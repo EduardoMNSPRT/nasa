@@ -1,0 +1,5 @@
+{
+  "name": "Parade Weather Predictor",
+  "description": "An application to predict the weather for your parade using AI. Enter a location and date to get a forecast and a generated image of the event, powered by Gemini.",
+  "requestFramePermissions": []
+}
